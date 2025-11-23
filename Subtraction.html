@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subtraction</title>
+    <link rel="stylesheet" href="./Calculator.css" type="text/css">
+</head>
+
+<body>
+    <!-- outer-div -->
+    <div id="calculate">
+        <!-- for-heading -->
+        <h1>Calculator</h1>
+        <!-- for-Manipulating the Calculation -->
+        <div class="flex-container">
+            <!-- Adding the Link -->
+            <div>
+                <a href="./Addition.html">+</a>
+            </div>
+            <div>
+                <a href="./Subtraction.html">-</a>
+            </div>
+            <div>
+                <a href="./Multiplication.html">*</a>
+            </div>
+            <div>
+                <a href="./Division.html">/</a>
+            </div>
+        </div>
+    </div>
+    <script>
+        //for Subtraction:
+        var minuend = prompt("Please,Enter your first Number for Subtraction:...");
+        var subtrahend = prompt("Please,Enter your Second Number for Subtraction:...");
+        var difference = Number(minuend) - Number(subtrahend);
+        alert("Difference Result : " + difference);
+    </script>
+</body>
+
+</html>

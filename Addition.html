@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addition</title>
+    <link rel="stylesheet" href="./Calculator.css" type="text/css">
+</head>
+
+<body>
+    <!-- outer-div -->
+    <div id="calculate">
+        <!-- for-heading -->
+        <h1>Calculator</h1>
+        <!-- for-Manipulating the Calculation -->
+        <div class="flex-container">
+            <!-- Adding the Link -->
+            <div>
+                <a href="./Addition.html">+</a>
+            </div>
+            <div>
+                <a href="./Subtraction.html">-</a>
+            </div>
+            <div>
+                <a href="./Multiplication.html">*</a>
+            </div>
+            <div>
+                <a href="./Division.html">/</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script>
+    //for Addition:
+    var firstNumber = prompt("Please,Enter your first Number for Addition:...");
+    var secondNumber = prompt("Please,Enter your Second Number for Addition:...");
+    var sumResult = Number(firstNumber) + Number(secondNumber);
+    alert("Sum Result: " + sumResult);
+</script>
+
+</html>

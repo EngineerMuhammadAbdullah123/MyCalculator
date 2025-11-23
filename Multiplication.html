@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication</title>
+    <link rel="stylesheet" href="./Calculator.css" type="text/css">
+</head>
+
+<body>
+    <!-- outer-div -->
+    <div id="calculate">
+        <!-- for-heading -->
+        <h1>Calculator</h1>
+        <!-- for-Manipulating the Calculation -->
+        <div class="flex-container">
+            <!-- Adding the Link -->
+            <div>
+                <a href="./Addition.html">+</a>
+            </div>
+            <div>
+                <a href="./Subtraction.html">-</a>
+            </div>
+            <div>
+                <a href="./Multiplication.html">*</a>
+            </div>
+            <div>
+                <a href="./Division.html">/</a>
+            </div>
+        </div>
+    </div>
+    <script>
+        // for Multiplication:
+        var multiplicand = prompt("Please,Enter your first Number for Multiplication:...");
+        var multiplier = prompt("Please,Enter your Second Number for Multiplication:...");
+        var product = Number(multiplicand) * Number(multiplier);
+        alert("Product Result : " + product);
+    </script>
+</body>
+
+</html>
